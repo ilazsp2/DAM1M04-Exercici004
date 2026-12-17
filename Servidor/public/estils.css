@@ -85,6 +85,64 @@
     border-color:#cfcfcf;
 }
 
+.gov-steps {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+}
+
+.gov-step {
+    flex: 1;
+    min-width: 0;
+}
+
+.step-top {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.step-top span {
+    font-size: 12px;
+    color: #808080;
+}
+
+.step-line {
+    flex: 1;
+    height: 2px;
+}
+
+.step-line.yellow {
+    background-color: #e5c32e;
+}
+
+.step-line.green {
+    background-color: #40b87a;
+}
+
+.step-line.blue {
+    background-color: #3897e8;
+}
+
+.step-line.purple {
+    background-color: #a855f7;
+}
+
+.gov-step h4 {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 0 10px 0;
+}
+
+.gov-step p {
+    font-size: 14px;
+    color: #808080;
+    margin: 0;
+}
+
 .atlas{
     max-width: 850px;
     padding: 120px 150px;
